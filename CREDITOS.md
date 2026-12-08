@@ -13,7 +13,7 @@ Agradecemos aos criadores que disponibilizam recursos para a comunidade de desen
 
 ## Licenças e atribuições
 
-Os links acima registram as origens informadas para consulta. Antes da versão final, confira a licença indicada em cada página do itch.io e os arquivos README ou de licença incluídos nos downloads. Algumas licenças exigem uma frase específica de atribuição, outras impõem condições para uso comercial, redistribuição ou modificação.
+Os links acima registram as origens informadas para consulta.
 
 A presença de um link nesta lista não substitui a verificação da licença nem confirma, por si só, que o recurso correspondente aparece na versão publicada do jogo.
 
